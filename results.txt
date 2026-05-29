@@ -1,0 +1,20 @@
+文件: animal.jpg
+英文: a photo of a lion family
+中文: 狮子家族的照片
+----------------------------------------
+文件: food.jpg
+英文: a photo of raw beef steaks with rosemary and tomatoes on a wooden cutting board
+中文: 木制剪板上含迷迭香和西红柿的生牛肉牛排照片
+----------------------------------------
+文件: park.jpg
+英文: a photo of a park bench under a tree
+中文: 一张树下公园长椅的照片
+----------------------------------------
+文件: room.jpg
+英文: a photo of a modern living room with a gray armchair and a plant
+中文: 一张现代客厅照片,里面有灰色的手椅和植物。
+----------------------------------------
+文件: street.jpg
+英文: a photo of two people riding bikes on a city street
+中文: 一张两人骑自行车在街上的照片。
+----------------------------------------
